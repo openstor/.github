@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="OpenStor CLI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081826"/>
+      <stop offset="1" stop-color="#12354b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <g transform="translate(96 156) scale(1.235294118)">
+    <rect width="136" height="136" rx="32" fill="#0b1f33" stroke="#2d5b78" stroke-width="2"/>
+    <ellipse cx="68" cy="43" rx="38" ry="14" fill="#9ce2bf"/>
+    <path d="M30 43v23c0 8.2 17 14.5 38 14.5s38-6.3 38-14.5V43" fill="none" stroke="#9ce2bf" stroke-width="8"/>
+    <path d="M30 70v23c0 8.2 17 14.5 38 14.5s38-6.3 38-14.5V70" fill="none" stroke="#5eb7ff" stroke-width="8"/>
+  </g>
+  <text x="324" y="258" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="80" font-weight="750">OpenStor CLI</text>
+  <text x="326" y="326" fill="#9fd3ff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="32">Copy · Sync · Manage</text>
+  <text x="324" y="394" fill="#789bb2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="23">$ openstor-cli cp ./data store/backup</text>
+  <text x="96" y="570" fill="#789bb2" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="24">github.com/openstor/openstor-cli</text>
+</svg>
