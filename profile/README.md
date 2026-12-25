@@ -31,13 +31,16 @@ Copy · Sync · Manage
 | [`openstor-kits`](https://github.com/openstor/openstor-kits) | Hashing, checksums and streaming encryption |
 | [`openstor-sdk`](https://github.com/openstor/openstor-sdk) | Go SDK for OpenStor and S3-compatible services |
 | [`openstor-cli`](https://github.com/openstor/openstor-cli) | Command-line client and local browser console |
+| [`migrator`](https://github.com/openstor/migrator) | GNU AGPLv3 migration tool from supported MinIO deployments to OpenStor OSXL 1.0, isolated from the Apache-2.0 product repositories |
 
 ## Provenance & license
 
 OpenStor is derived from the **last Apache-2.0-licensed MinIO codebase** — the
 release line from before MinIO relicensed to GNU AGPLv3 — through the OtterIO
 maintenance line. Original MinIO and third-party copyright notices remain in
-each repository's `LICENSE`, `NOTICE`, and `CREDITS`.
+each repository's `LICENSE`, `NOTICE`, and `CREDITS`. The four core product
+repositories stay Apache-2.0; the separate `openstor/migrator` repository is
+GNU AGPLv3 and never enters the server, SDK, CLI, or kits.
 
 OpenStor is an independent project and is not affiliated with, endorsed by, or
 sponsored by MinIO or any upstream project.

@@ -34,12 +34,13 @@ openstor@github:~$ _
 | [`openstor/openstor-kits`](https://github.com/openstor/openstor-kits) | Hashing, checksums and streaming-encryption building blocks | Go |
 | [`openstor/openstor-sdk`](https://github.com/openstor/openstor-sdk) | Go client SDK for OpenStor and S3-compatible services | Go |
 | [`openstor/openstor-cli`](https://github.com/openstor/openstor-cli) | Command-line client and local browser console | Go |
+| [`openstor/migrator`](https://github.com/openstor/migrator) | GNU AGPLv3 migration tool from supported MinIO deployments to OpenStor OSXL 1.0; isolated from the Apache-2.0 product repositories | Go |
 
 ## Provenance
 
 OpenStor is derived from the **last Apache-2.0-licensed MinIO codebase** — the release line from before MinIO relicensed to GNU AGPLv3 — through the OtterIO maintenance line. The OpenStor server baseline is recorded in [`openstor/openstor` `NOTICE`](https://github.com/openstor/openstor/blob/main/NOTICE) at commit `f3a7cfa53c1a3a7c88b595f0cf134db61678e067`.
 
-The OpenStor repositories remain under the Apache License 2.0. Original MinIO and third-party copyright notices remain in each repository's `LICENSE`, `NOTICE` and `CREDITS`. OpenStor is an independent project and is not affiliated with, endorsed by, or sponsored by MinIO or any upstream project.
+The four core OpenStor product repositories remain under the Apache License 2.0. Original MinIO and third-party copyright notices remain in each repository's `LICENSE`, `NOTICE` and `CREDITS`. The separate `openstor/migrator` repository is licensed under GNU AGPLv3 and never enters the Apache-2.0 server, SDK, CLI, or kits. OpenStor is an independent project and is not affiliated with, endorsed by, or sponsored by MinIO or any upstream project.
 
 ## Brand assets
 
